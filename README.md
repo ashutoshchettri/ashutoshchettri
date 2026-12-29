@@ -1,68 +1,33 @@
 <div align="center">
-  <h1><code><b>ASHUTOSH CHETTRI</b></code></h1>
-  <p><i>Software Engineer </i> | <i>Mobile Application Architect</i></p>
 
-  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1000&color=CBA6F7&center=true&vCenter=true&width=640&height=60&lines=ASHUTOSH+CHETTRI;Software+Engineer;Mobile+Application+Architect" alt="Ashutosh Chettri: Full Stack Developer and Mobile Application Developer" />
 
-  <table align="center">
-    <tr>
-      <td><code><b>HOST:</b> ashutosh-chettri</code></td>
-      <td><code><b>OS:</b> Arch Linux</code></td>
-      <td><code><b>WM:</b> Hyprland</code></td>
-      <td><code><b>TERM:</b> Kitty</code></td>
-    </tr>
-  </table>
 </div>
 
----
+## ▍About
 
-### 📂 [ root / dev / ashutosh ]
+Linux and Android enthusiast who likes to tinker, tweak, and rebuild software until it fits exactly how I want it. I also build mobile and web apps.
 
-<table width="100%">
-  <tr>
-    <td width="55%" valign="top">
-      <h4>🛰️ . [ CONTROL_CENTER ]</h4>
-      <ul>
-        <li><b>Entity:</b> Founder, Kontract Info</li>
-        <li><b>Directives:</b> Engineering In-house Logistics Software</li>
-        <li><b>Philosophy:</b> "Act with purpose, detach from outcome."</li>
-        <li><b>Focus:</b> System-level performance & UX harmony</li>
-      </ul>
-    </td>
-    <td width="45%" valign="top">
-      <h4>📱 . [ MOBILE_ENGINE ]</h4>
-      <ul>
-        <li><b>Platform:</b> Android & iOS</li>
-        <li><b>Frameworks:</b> Flutter, React Native</li>
-        <li><b>Frontend:</b> React, Next.js</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+## ▍Stack
 
----
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+</p>
 
-### 🛠️ . [ BINARY_STYLING ]
+**Platforms:** Android & iOS & Web & Maybe desktop apps as well
+
+## ▍Stats
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,dart,java,kotlin&perline=5" />
-  <br />
-  <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,apple,androidstudio,postgresql,git,arch,vscode,figma&perline=5" />
+  <img height="170" alt="GitHub stats for ashutoshchettri" src="https://github-readme-stats.vercel.app/api?username=ashutoshchettri&show_icons=true&theme=catppuccin_mocha&hide_border=true" />
+  <img height="170" alt="Top languages for ashutoshchettri" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashutoshchettri&layout=compact&theme=catppuccin_mocha&hide_border=true" />
+  <img height="170" alt="GitHub contribution streak for ashutoshchettri" src="https://streak-stats.demolab.com/?user=ashutoshchettri&background=1E1E2E&border=00000000&ring=CBA6F7&fire=F38BA8&currStreakLabel=CBA6F7&sideLabels=CDD6F4&sideNums=CDD6F4&dates=A6ADC8" />
 </div>
-
----
-
-### ⚙️ . [ WORKSTATION_DOTFILES ]
-
-```yml
-environment:
-  distro: "Arch Linux (Rolling)"
-  compositor: "Hyprland (Wayland)"
-  font: "JetBrains Mono"
-  
-interface_rules:
-  corners: "5px (Rounded)"
-  background: "#000000"
-  blur: "Enabled (Glassmorphism)"
-  opacity: 0.8
-  visual_logic: "Spacing > Decoration"
